@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# build output
+.next/
+dist/
+build/
+out/
+
+# environment
+.env
+.env.local
+.env.*.local
+
+# logs and local data
+*.log
+*.db
+*.sqlite
+data/
+output/
+tmp/
+
+# templates and client documents are not part of this repo
+*.docx
+*.pptx
+*.xlsx
+*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
